@@ -1,6 +1,6 @@
 const http = require('node:http');
 
-unction readJson(req) {
+function readJson(req) {
   return new Promise((resolve, reject) => {
     let body = '';
     req.on('data', (chunk) => {
